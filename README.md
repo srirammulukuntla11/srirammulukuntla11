@@ -4,7 +4,7 @@
 I'm a **B.Tech Computer Science (AI & ML)** student with hands-on experience in **AI/ML, Full-Stack Development (MERN), DSA, and AI-driven automation**.
 
 - 🤖 Built **50+ workflow automations** and **40+ AI agents** using **n8n**
-- 💻 Strong foundation in **Java, Python, TypeScript, MERN Stack & DSA**
+- 💻 Strong foundation in **Java, Python, MERN Stack & DSA**
 - 🔭 Building practical AI-powered apps like **FlowSentry-AI**, **BrandTraceAI**, and **ContradictionX**
 - 🎯 Focused on solving real-world problems with scalable, impactful software
 
